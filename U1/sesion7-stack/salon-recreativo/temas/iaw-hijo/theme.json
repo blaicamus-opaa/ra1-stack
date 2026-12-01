@@ -2,50 +2,225 @@
   "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
   "version": 3,
   "settings": {
+    "appearanceTools": true,
     "color": {
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
       "palette": [
         {
           "slug": "base",
-          "color": "#F4F7FA",
-          "name": "Base"
+          "color": "#F8FAFC",
+          "name": "Fondo Principal"
+        },
+        {
+          "slug": "surface",
+          "color": "#EFF6FF",
+          "name": "Superficie Secundaria"
         },
         {
           "slug": "contrast",
-          "color": "#21295C",
-          "name": "Contrast"
+          "color": "#0F172A",
+          "name": "Azul Marino Profundo"
+        },
+        {
+          "slug": "primary",
+          "color": "#DC2626",
+          "name": "Rojo Mugiwara"
+        },
+        {
+          "slug": "secondary",
+          "color": "#D97706",
+          "name": "Dorado Tesoro"
+        },
+        {
+          "slug": "link",
+          "color": "#0284C7",
+          "name": "Azul Grand Line"
         },
         {
           "slug": "accent-1",
-          "color": "#065A82",
-          "name": "Accent 1"
+          "color": "#DC2626",
+          "name": "Accent 1 (Rojo Mugiwara)"
         },
         {
           "slug": "accent-2",
-          "color": "#1C7293",
-          "name": "Accent 2"
+          "color": "#D97706",
+          "name": "Accent 2 (Dorado Tesoro)"
+        },
+        {
+          "slug": "accent-3",
+          "color": "#0284C7",
+          "name": "Accent 3 (Enlaces)"
+        },
+        {
+          "slug": "accent-4",
+          "color": "#475569",
+          "name": "Accent 4 (Pizarra)"
+        },
+        {
+          "slug": "accent-5",
+          "color": "#EFF6FF",
+          "name": "Accent 5 (Superficie)"
+        },
+        {
+          "slug": "accent-6",
+          "color": "#CBD5E1",
+          "name": "Accent 6 (Borde Sutil)"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "grand-line-hero",
+          "gradient": "linear-gradient(135deg, #0F172A 0%, #1E3A8A 55%, #0284C7 100%)",
+          "name": "Degradado Marino Grand Line"
+        },
+        {
+          "slug": "treasure-gold",
+          "gradient": "linear-gradient(135deg, #D97706 0%, #F59E0B 100%)",
+          "name": "Oro del Nuevo Mundo"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "820px",
+      "wideSize": "1240px"
+    },
+    "spacing": {
+      "units": ["%", "px", "em", "rem", "vh", "vw"]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "name": "Sistema / Manrope",
+          "slug": "manrope",
+          "fontFamily": "Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif"
+        },
+        {
+          "name": "Fira Code",
+          "slug": "fira-code",
+          "fontFamily": "\"Fira Code\", ui-monospace, SFMono-Regular, Menlo, monospace"
         }
       ]
     }
   },
   "styles": {
     "color": {
-      "background": "#F4F7FA",
-      "text": "#21295C"
+      "background": "#F8FAFC",
+      "text": "#0F172A"
+    },
+    "spacing": {
+      "blockGap": "1.5rem",
+      "padding": {
+        "left": "var:preset|spacing|50",
+        "right": "var:preset|spacing|50"
+      }
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|manrope",
+      "fontSize": "1.0625rem",
+      "fontWeight": "400",
+      "lineHeight": "1.7",
+      "letterSpacing": "0"
     },
     "elements": {
       "link": {
         "color": {
-          "text": "#065A82"
+          "text": "#0284C7"
         },
         ":hover": {
           "color": {
-            "text": "#1C7293"
+            "text": "#0369A1"
           }
         }
       },
       "heading": {
         "color": {
-          "text": "#21295C"
+          "text": "#0F172A"
+        },
+        "typography": {
+          "fontWeight": "800",
+          "lineHeight": "1.22",
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "clamp(2rem, 4vw, 2.85rem)"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "clamp(1.5rem, 2.8vw, 2.1rem)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "1.3rem"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "#DC2626",
+          "text": "#FFFFFF"
+        },
+        "border": {
+          "radius": "10px"
+        },
+        "typography": {
+          "fontWeight": "700",
+          "fontSize": "0.975rem"
+        },
+        "spacing": {
+          "padding": {
+            "top": "0.8rem",
+            "bottom": "0.8rem",
+            "left": "1.6rem",
+            "right": "1.6rem"
+          }
+        },
+        ":hover": {
+          "color": {
+            "background": "#B91C1C",
+            "text": "#FFFFFF"
+          }
+        }
+      }
+    },
+    "blocks": {
+      "core/navigation": {
+        "typography": {
+          "fontWeight": "600",
+          "fontSize": "0.975rem"
+        }
+      },
+      "core/site-title": {
+        "typography": {
+          "fontWeight": "800",
+          "fontSize": "1.35rem",
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "core/quote": {
+        "border": {
+          "left": {
+            "color": "#D97706",
+            "width": "4px",
+            "style": "solid"
+          }
+        },
+        "color": {
+          "background": "#EFF6FF",
+          "text": "#0F172A"
+        },
+        "spacing": {
+          "padding": {
+            "top": "1.25rem",
+            "bottom": "1.25rem",
+            "left": "1.5rem",
+            "right": "1.5rem"
+          }
         }
       }
     }

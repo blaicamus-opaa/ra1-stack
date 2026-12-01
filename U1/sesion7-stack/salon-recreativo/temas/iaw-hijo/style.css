@@ -1,0 +1,375 @@
+/*
+Theme Name:     IAW Hijo
+Theme URI:      
+Description:    Tema hijo de Twenty Twenty-Five para Grand Line Archive (Enciclopedia y Comunidad de One Piece).
+Author:         Grand Line Archive
+Author URI:     
+Template:       twentytwentyfive
+Version:        0.2.0
+*/
+
+:root {
+  --gl-bg: #F8FAFC;
+  --gl-surface: #EFF6FF;
+  --gl-navy: #0F172A;
+  --gl-navy-mid: #1E3A8A;
+  --gl-red: #DC2626;
+  --gl-red-dark: #B91C1C;
+  --gl-gold: #D97706;
+  --gl-gold-light: #FEF3C7;
+  --gl-link: #0284C7;
+  --gl-link-hover: #0369A1;
+  --gl-border: #E2E8F0;
+  --gl-shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.06);
+  --gl-shadow-md: 0 12px 30px rgba(15, 23, 42, 0.11);
+  --gl-shadow-lg: 0 22px 45px -12px rgba(15, 23, 42, 0.35);
+}
+
+/* Cabecera y navegacion */
+header.wp-block-template-part {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--gl-border);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+}
+
+.wp-block-site-title a {
+  color: var(--gl-navy);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.wp-block-site-title a::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gl-red), var(--gl-gold));
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
+}
+
+.wp-block-navigation .wp-block-navigation-item__content {
+  color: var(--gl-navy);
+  padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  text-decoration: none;
+}
+
+.wp-block-navigation .wp-block-navigation-item__content:hover,
+.wp-block-navigation .current-menu-item > .wp-block-navigation-item__content {
+  color: var(--gl-red);
+  background-color: var(--gl-surface);
+}
+
+/* Cabeceras Hero con degradado marino */
+.gl-hero {
+  background: linear-gradient(135deg, #0F172A 0%, #172554 52%, #0369A1 100%);
+  color: #F8FAFC;
+  border-radius: 18px;
+  padding: clamp(2.25rem, 5vw, 4rem) clamp(1.5rem, 4vw, 3.25rem);
+  border-bottom: 4px solid var(--gl-gold);
+  box-shadow: var(--gl-shadow-lg);
+  position: relative;
+  overflow: hidden;
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.gl-hero h1,
+.gl-hero h2,
+.gl-hero p {
+  color: #F8FAFC;
+}
+
+.gl-hero p {
+  color: #E2E8F0;
+  max-width: 68ch;
+}
+
+.gl-hero-kicker {
+  display: inline-block;
+  background: rgba(217, 119, 6, 0.2);
+  color: #FCD34D;
+  border: 1px solid rgba(252, 211, 77, 0.45);
+  border-radius: 999px;
+  padding: 0.28rem 0.9rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+/* Tarjetas con sombra suave */
+.gl-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--gl-border);
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: var(--gl-shadow-sm);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.gl-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--gl-shadow-md);
+  border-color: #BFDBFE;
+}
+
+.gl-card--surface {
+  background-color: var(--gl-surface);
+  border-color: #DBEAFE;
+}
+
+.gl-card--accent-red {
+  border-top: 4px solid var(--gl-red);
+}
+
+.gl-card--accent-gold {
+  border-top: 4px solid var(--gl-gold);
+}
+
+.gl-card--accent-blue {
+  border-top: 4px solid var(--gl-link);
+}
+
+.gl-card h3 {
+  margin-top: 0.35rem;
+  margin-bottom: 0.65rem;
+  color: var(--gl-navy);
+}
+
+/* Insignias de recompensa (Berry) y etiquetas */
+.gl-badge-berry,
+.gl-bounty {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+  color: #92400E;
+  border: 1px solid var(--gl-gold);
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  font-family: "Fira Code", ui-monospace, monospace;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+}
+
+.gl-badge-role {
+  display: inline-block;
+  background-color: var(--gl-surface);
+  color: var(--gl-link-hover);
+  border: 1px solid #BAE6FD;
+  border-radius: 6px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.gl-badge-danger {
+  display: inline-block;
+  background-color: #FEE2E2;
+  color: #991B1B;
+  border: 1px solid #FCA5A5;
+  border-radius: 6px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* Botones estilizados */
+.wp-block-button__link {
+  border-radius: 10px;
+  font-weight: 700;
+  padding: 0.8rem 1.55rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.22);
+}
+
+.wp-block-button__link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.32);
+}
+
+.wp-block-button.is-style-outline .wp-block-button__link {
+  background-color: transparent;
+  border: 2px solid currentColor;
+  box-shadow: none;
+}
+
+.gl-hero .wp-block-button.is-style-outline .wp-block-button__link {
+  color: #FCD34D;
+  border-color: #FCD34D;
+}
+
+.gl-hero .wp-block-button.is-style-outline .wp-block-button__link:hover {
+  background-color: rgba(252, 211, 77, 0.14);
+}
+
+/* Bloque de ultimas noticias dinamicas */
+.wp-block-latest-posts.is-grid {
+  gap: 1.5rem;
+}
+
+.wp-block-latest-posts.is-grid > li {
+  background-color: #FFFFFF;
+  border: 1px solid var(--gl-border);
+  border-top: 4px solid var(--gl-link);
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: var(--gl-shadow-sm);
+  margin: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wp-block-latest-posts.is-grid > li:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--gl-shadow-md);
+}
+
+.wp-block-latest-posts__post-title {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--gl-navy);
+  text-decoration: none;
+  margin-bottom: 0.45rem;
+}
+
+.wp-block-latest-posts__post-title:hover {
+  color: var(--gl-red);
+}
+
+.wp-block-latest-posts__post-date {
+  color: #64748B;
+  font-size: 0.85rem;
+  margin-bottom: 0.65rem;
+}
+
+.wp-block-latest-posts__post-excerpt {
+  color: #334155;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+/* Bloque RSS en Noticias del sector */
+.wp-block-rss {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.wp-block-rss__item {
+  background: #FFFFFF;
+  border: 1px solid var(--gl-border);
+  border-left: 4px solid var(--gl-gold);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--gl-shadow-sm);
+}
+
+.wp-block-rss__item-title a {
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--gl-navy);
+  text-decoration: none;
+}
+
+.wp-block-rss__item-title a:hover {
+  color: var(--gl-link);
+}
+
+/* Seccion CTA / Suscripcion y Contact Form 7 */
+.gl-cta-box {
+  background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+  border: 1px solid #BFDBFE;
+  border-left: 5px solid var(--gl-red);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--gl-shadow-sm);
+}
+
+.wpcf7-form {
+  background: #FFFFFF;
+  border: 1px solid var(--gl-border);
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: var(--gl-shadow-sm);
+}
+
+.wpcf7-form input[type="text"],
+.wpcf7-form input[type="email"],
+.wpcf7-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  background-color: #F8FAFC;
+  color: var(--gl-navy);
+  font-family: inherit;
+  font-size: 1rem;
+  margin-top: 0.35rem;
+}
+
+.wpcf7-form input:focus,
+.wpcf7-form textarea:focus {
+  outline: none;
+  border-color: var(--gl-link);
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.16);
+}
+
+.wpcf7-form input[type="submit"] {
+  background-color: var(--gl-red);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  padding: 0.85rem 1.8rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.wpcf7-form input[type="submit"]:hover {
+  background-color: var(--gl-red-dark);
+  transform: translateY(-1px);
+}
+
+/* Citas */
+.wp-block-quote {
+  border-radius: 0 12px 12px 0;
+  font-style: italic;
+}
+
+/* Pie de pagina */
+footer.wp-block-template-part {
+  background-color: #0F172A;
+  color: #E2E8F0;
+  border-top: 4px solid var(--gl-gold);
+  margin-top: 4rem;
+}
+
+footer.wp-block-template-part a,
+footer.wp-block-template-part .wp-block-site-title a {
+  color: #F8FAFC;
+}
+
+footer.wp-block-template-part a:hover {
+  color: #FCD34D;
+}
+
+footer.wp-block-template-part p {
+  color: #CBD5E1;
+}
