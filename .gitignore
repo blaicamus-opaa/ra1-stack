@@ -11,3 +11,8 @@ informes/
 feed.xml
 **/feed.xml
 **/wp-content/uploads/
+*.zip
+*.pdf
+*.html
+U1/sesiones/
+U1/temario/
