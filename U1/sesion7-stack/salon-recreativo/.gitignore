@@ -1,0 +1,12 @@
+.env
+**/.env
+backups/
+**/backups/
+exportaciones/
+**/exportaciones/
+logs/
+**/logs/
+informes/
+**/informes/
+feed.xml
+**/feed.xml
